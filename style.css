@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1518791841217-8f162f1e1131")
+              no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Register Card */
+.card {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  margin-bottom: 30px;
+}
+
+.card h2 {
+  text-align: center;
+  color: #4facfe;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.card input,
+.card select,
+.card textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #cce7ff;
+  outline: none;
+}
+
+.card input:focus,
+.card select:focus,
+.card textarea:focus {
+  border-color: #4facfe;
+}
+
+/* Button */
+.card button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: linear-gradient(to right, #4facfe, #00c6ff);
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  opacity: 0.9;
+}
+
+/* Registered Users */
+h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+/* Table */
+table {
+  width: 95%;
+  max-width: 1100px;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.95);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: linear-gradient(to right, #4facfe, #00c6ff);
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f9ff;
+}
+
+/* Action Buttons */
+td button {
+  padding: 5px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+td button:first-child {
+  background-color: #ffc107;
+  color: #000;
+}
+
+td button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .card {
+    width: 95%;
+  }
+
+  table {
+    font-size: 12px;
+  }
+}

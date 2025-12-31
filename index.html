@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Register</h2>
+
+  <input id="name" placeholder="Name">
+  <input id="email" placeholder="Email">
+  <input id="password" placeholder="Password" type="password">
+
+  <select id="gender">
+    <option value="">Select gender</option>
+    <option>Male</option>
+    <option>Female</option>
+  </select>
+
+  <input id="course" placeholder="Course">
+  <input id="institution" placeholder="Institution">
+  <input id="location" placeholder="Location">
+  <textarea id="address" placeholder="Address"></textarea>
+
+  <button onclick="register()">Register</button>
+</div>
+
+<h3>Registered Users</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th><th>Email</th><th>Gender</th>
+      <th>Course</th><th>Institution</th>
+      <th>Location</th><th>Address</th><th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="userTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
